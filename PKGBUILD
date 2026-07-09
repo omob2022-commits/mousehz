@@ -1,10 +1,10 @@
-# Maintainer: Omob <YOUR_EMAIL_HERE>
+# Maintainer: Omob <omob2022@gmail.com>
 pkgname=mousehz
 pkgver=1.0.0
 pkgrel=1
 pkgdesc="Measure real mouse/trackpad polling rate (Hz) via evdev"
 arch=('x86_64' 'aarch64')
-url="https://github.com/YOUR_USERNAME/mousehz"
+url="https://github.com/omob2022-commits/mousehz"
 license=('MIT')
 depends=('glibc')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
